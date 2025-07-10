@@ -16,7 +16,7 @@ This page lists the parts used in the RetroPieGameboy project, along with their 
 **Description:** Main display for the console.  
 **Quantity:** 1  
 **Approx. Price:** $20 NZD  
-https://www.aliexpress.com/item/1005003120684423.html
+https://www.aliexpress.com/item/1005003120684423.html \
 <img src="images/display.jpeg" width="250">
 
 ---
@@ -25,7 +25,7 @@ https://www.aliexpress.com/item/1005003120684423.html
 **Description:** Custom button board for main controls.  
 **Quantity:** 1  
 **Approx. Price:** $5 NZD  
-https://www.aliexpress.com/item/32993474020.html
+https://www.aliexpress.com/item/32993474020.html \
 <img src="images/buttonboard.jpeg" width="250">
 
 ---
@@ -42,7 +42,7 @@ https://www.aliexpress.com/item/32993474020.html
 **Description:** Gameboy buttons for tactile feedback (pick your colour!).  
 **Quantity:** 1 set  
 **Approx. Price:** $5 NZD  
-https://www.aliexpress.com/item/1005002518901690.html
+https://www.aliexpress.com/item/1005002518901690.html \
 <img src="images/gbbuttonpads.png" width="250">
 
 ---
@@ -59,7 +59,7 @@ https://www.aliexpress.com/item/1005002518901690.html
 **Description:** Main power source for the console.  
 **Quantity:** 1  
 **Approx. Price:** $20 NZD  
-https://www.aliexpress.com/item/1005005797608566.html
+https://www.aliexpress.com/item/1005005797608566.html \
 <img src="images/batt.jpg" width="250">
 
 ---
@@ -68,7 +68,7 @@ https://www.aliexpress.com/item/1005005797608566.html
 **Description:** Voltage regulator to step down battery voltage to 5V.  
 **Quantity:** 1  
 **Approx. Price:** $2 NZD  
-https://www.aliexpress.com/item/32653212622.html
+https://www.aliexpress.com/item/32653212622.html \
 <img src="images/lm2596.jpg" width="250">
 
 ---
