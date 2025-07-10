@@ -4,7 +4,7 @@ This wiki is dedicated to the RetroPieGameboy project, you will find info here t
 
 ## Table of Contents
 - [Parts](Parts.md)
-- [Prototype](TestType.md)
+- [Prototype](Prototype.md)
 
 Parts are listed in the [Parts](Parts.md) page. \
-Prototype is documented in the [Prototype](TestType.md) page.
+Prototype is documented in the [Prototype](Prototype.md) page.
